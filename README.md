@@ -10,7 +10,7 @@ Frontend React, Next.js, Tailwind CSS, Material UI<br/>
 Backend:Node.js, Express.js, fastapi REST APIs, WebSockets, PostgreSQL, MongoDB, Prisma, Mongoose, Convex<br/>
 AI:Vercel AI SDK, OpenRouter, Gemini, Ollama, AI agents and developer tooling<br/>
 RAG: langchain, langraph, Qdrant, pinecone, langfuse, OpenAI Embeddings<br/>
-DevOps & Tools: Linux, Docker, Docker Compose, GitHub Actions, Vercel, Supabase, Git, GitHub, pnpm, Vite, Postman<br/>
+DevOps & Tools: Linux, Docker, Docker Compose, GitHub Actions, Vercel, Supabase, Git, GitHub, pnpm, Vite, Postman, redis<br/>
 <br/>
 
 * Support my work
