@@ -12,6 +12,7 @@ DevOps & Tools: Linux, Docker, Docker Compose, GitHub Actions, Vercel, Supabase,
 
 * Support my work
 * Connect with me: samrathore07062007@gmail.com
+* Connect on call: https://cal.com/sammy-stackx/30min
   <br/>
 
 Always building, learning and looking for the next hard problem.
